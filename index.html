@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title -->
+    <title>Student Registration System</title>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Student Registration System</h1>
+    <p>
+        This system allows users to register student details, 
+        view registered records, and manage them using edit 
+        and delete options.
+    </p>
+    </header>
+    <section>
+    <h2 style="text-align: center;">Register Student</h2>
+
+    <form id="studentForm">
+        <div>
+            <label for="studentName">Student Name</label><br>
+            <input type="text" id="studentName" placeholder="Enter student name">
+        </div>
+
+        <div>
+            <label for="studentId">Student ID</label><br>
+            <input type="text" id="studentId" placeholder="Enter student ID">
+        </div>
+
+        <div>
+            <label for="email">Email ID</label><br>
+            <input type="email" id="email" placeholder="Enter email address">
+        </div>
+
+        <div>
+            <label for="contact">Contact Number</label><br>
+            <input type="text" id="contact" placeholder="Enter contact number">
+        </div>
+
+        <button type="submit">Add Student</button>
+    </form>
+    </section>
+    <!-- task 4 -->
+    <section id="displaySection">
+    <h2>Registered Students</h2>
+
+    <!-- This container will hold all student records -->
+    <div id="studentList">
+        <p>No students registered yet.</p>
+    </div>
+    </section>
+
+    
+<script src="script.js"></script>
+</body>
+</html>
