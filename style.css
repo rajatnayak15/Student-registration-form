@@ -1,0 +1,119 @@
+/* ====== GLOBAL STYLES ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+    color: #333;
+    padding: 20px;
+}
+
+/* ====== HEADER ====== */
+header {
+    background-color: #4f46e5;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+header p {
+    max-width: 700px;
+    margin: 0  auto;
+}
+header h1 {
+    margin-bottom: 8px;
+}
+
+/* ====== FORM SECTION ====== */
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #4f46e5;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4338ca;
+}
+
+/* ====== DISPLAY SECTION ====== */
+#studentList {
+    margin-top: 15px;
+}
+
+/* Placeholder message */
+#studentList p {
+    text-align: center;
+    color: #777;
+}
+
+
+/* ====== RESPONSIVENESS ====== */
+
+/* 📱 Mobile (≤ 640px) */
+@media (max-width: 640px) {
+    body {
+        padding: 10px;
+    }
+
+    header, section {
+        padding: 15px;
+    }
+}
+
+/* 📲 Tablet (641px – 1024px) */
+@media (min-width: 641px) and (max-width: 1024px) {
+    body {
+        padding: 30px;
+    }
+
+    section {
+        max-width: 700px;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+}
+
+/* 💻 Desktop (≥ 1025px) */
+@media (min-width: 1025px) {
+    body {
+        padding: 40px;
+    }
+
+    section {
+        max-width: 900px;
+        margin: auto;
+        margin-bottom: 25px;
+    }
+}
